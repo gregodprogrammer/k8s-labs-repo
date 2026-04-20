@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Kubernetes backup files
+*-backup.yaml
+03-deploy-backup.yaml
+
+# Azure credentials
+.azure/
+*.pem
+*.key
